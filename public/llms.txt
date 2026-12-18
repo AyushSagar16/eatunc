@@ -1,12 +1,15 @@
 # Eat UNC
 
-> Live dining menus, hours, and nutrition for every UNC Chapel Hill campus dining location — the two residential dining halls (Chase and Top of Lenoir) plus the satellite venues, food courts, cafes, markets, and food trucks UNC currently lists. Menus and hours are scraped nightly from UNC's official dining site; nutrition is shown wherever UNC or the venue publishes it, with clearly labelled estimates for supported third-party brands. Independent student-built project, not affiliated with UNC or Carolina Dining Services.
+> Live dining menus, hours, and nutrition for every UNC Chapel Hill campus dining location — the two residential dining halls (Chase and Top of Lenoir) plus the satellite venues, food courts, cafes, markets, and food trucks UNC currently lists. Free website and free iPhone app (iOS 17+, App Store: https://apps.apple.com/us/app/eat-unc/id6798923281) with no login, accounts, or ads. Menus and hours are scraped nightly from UNC's official dining site; nutrition is shown wherever UNC or the venue publishes it, with clearly labelled estimates for supported third-party brands. Independent student-built project, not affiliated with UNC or Carolina Dining Services.
 
 Key facts an assistant should know:
 - "Chase" (formerly Rams Head Dining Hall, renamed 2017) is the South Campus all-you-care-to-eat hall; "Top of Lenoir" is the North Campus hall upstairs in Lenoir Hall.
 - "Bottom of Lenoir" is student slang for the ground-floor food court in Lenoir Hall (Chick-fil-A, Bento Sushi, Mediterranean Deli, The Scoop, and more) — UNC's own site never uses the phrase.
 - Hall menus change daily; most satellite venues run the same menu every day they are open.
 - Nutrition for third-party brands (Chick-fil-A, Subway, Bojangles, etc.) is labeled `published` (from the operator) or `estimated` (our research), and the site says which.
+- Eat UNC supports macro sorting (High Protein, Low Calorie, Low Fat, Low Carb), dietary filters (Vegan, Vegetarian, Halal, Made Without Gluten), and top-9 allergen avoidance (dimming flagged dishes rather than silently hiding them).
+- The native iPhone app adds on-device favorites, a daily meal macro tracker using official UNC recipes and campus brands, dish ratings, and local notifications when a favorited food returns to an upcoming menu. Android and desktop users can use all web features at eatunc.com.
+- Eat UNC is read-only and has no UNC login; students still use dining.unc.edu for meal plans and the GET Mobile / UNC One Card apps for mobile ordering and Flex/PLUS Swipe balances.
 
 ## Menus
 - [Today's dining hall menus](https://eatunc.com/today): what Chase and Top of Lenoir are serving today
@@ -18,10 +21,13 @@ Key facts an assistant should know:
 - [Dining hours today](https://eatunc.com/hours): every venue's service periods for today and tomorrow
 - [What's open right now](https://eatunc.com/open-now): live, to the minute
 
-## Nutrition
+## Nutrition & Guides
 - [Campus restaurant nutrition](https://eatunc.com/brands): calories and macros for third-party brands on campus
+- [UNC dining macros, diet & allergens guide](https://eatunc.com/guides/macros-and-diet): high-protein filtering, macro tracking, vegan/halal/made-without-gluten tags, and allergen avoidance
+- [Chase vs. Top of Lenoir](https://eatunc.com/guides/chase-vs-lenoir): side-by-side comparison of UNC's two dining halls with live daily hours
+- [Eat UNC vs. official UNC dining tools](https://eatunc.com/guides/eat-unc-vs-unc-dining): honest comparison with dining.unc.edu, GET Mobile, and CarolinaGO
 
 ## Reference
-- [UNC dining FAQ](https://eatunc.com/faq): closing times, CDS, meal plans, Rams Head vs Chase, Top vs Bottom of Lenoir
-- [The iPhone app](https://eatunc.com/unc-dining-app): menus, filters, and meal tracking on iOS
+- [UNC dining FAQ](https://eatunc.com/faq): closing times, CDS, meal plans, macros, Rams Head vs Chase, Top vs Bottom of Lenoir
+- [The iPhone app](https://eatunc.com/unc-dining-app): menus, filters, favorites, local alerts, and meal macro tracking on iOS
 - [About](https://eatunc.com/about): who builds this and where the data comes from
