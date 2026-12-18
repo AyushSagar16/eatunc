@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { getHomeSnapshot } from "@/lib/home";
 import { pickCatchphrase } from "@/lib/catchphrase";
 import { canonical, jsonLd } from "@/lib/seo";
+import { APP_STORE_URL } from "@/lib/app-store";
 
 // Dynamic rendering - no caching
 export const dynamic = 'force-dynamic';
@@ -36,22 +37,35 @@ const homepageStructuredData = {
       "@id": `${canonical("/")}#organization`,
       name: "Eat UNC",
       url: canonical("/"),
+      sameAs: [APP_STORE_URL],
       logo: {
         "@type": "ImageObject",
         url: `${canonical("/")}/eat_unc_logo_square.png`,
       },
       description:
-        "An independent, student-built guide to dining at UNC Chapel Hill. Not affiliated with the University of North Carolina at Chapel Hill or Carolina Dining Services.",
+        "An independent, student-built website and free iPhone app for dining at UNC Chapel Hill: daily Chase and Top of Lenoir menus, live campus hours, nutrition and macros, dietary and allergen filters, and a meal tracker. Not affiliated with UNC Chapel Hill or Carolina Dining Services.",
     },
     {
       "@type": "WebSite",
       "@id": `${canonical("/")}#website`,
       name: "Eat UNC",
-      alternateName: ["Eat UNC", "UNC Dining Menu"],
+      alternateName: ["Eat UNC", "UNC Dining Menu", "EatUNC"],
       url: canonical("/"),
       publisher: { "@id": `${canonical("/")}#organization` },
       description:
-        "Daily menus, hours and nutrition for every UNC Chapel Hill dining location, including Chase, Top of Lenoir, the Beach Cafe and Bottom of Lenoir.",
+        "Daily menus, live hours, macros, and allergen filters for every UNC Chapel Hill dining location, including Chase, Top of Lenoir, Bottom of Lenoir, and the Beach Cafe.",
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": `${canonical("/unc-dining-app")}#app`,
+      name: "Eat UNC",
+      applicationCategory: "FoodAndDrink",
+      operatingSystem: "iOS 17.0",
+      url: canonical("/unc-dining-app"),
+      installUrl: APP_STORE_URL,
+      downloadUrl: APP_STORE_URL,
+      isAccessibleForFree: true,
+      publisher: { "@id": `${canonical("/")}#organization` },
     },
   ],
 };

@@ -132,6 +132,8 @@ const DIET_TO_SCHEMA: Record<string, string> = {
     halal: 'https://schema.org/HalalDiet',
     kosher: 'https://schema.org/KosherDiet',
     'gluten free': 'https://schema.org/GlutenFreeDiet',
+    'gluten-free': 'https://schema.org/GlutenFreeDiet',
+    'made without gluten': 'https://schema.org/GlutenFreeDiet',
 }
 
 function suitableForDiet(preferences?: string | null): string[] | undefined {

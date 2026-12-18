@@ -333,6 +333,42 @@ function buildGroups(date: string, locations: Location[], hours: LocationHours[]
         },
     ]
 
+    const nutritionEntries: FaqEntry[] = [
+        {
+            question: 'How do I find high-protein food or track macros at UNC dining halls?',
+            answer: 'Open today’s Chase or Top of Lenoir menu on Eat UNC and turn on the High Protein, Low Calorie, Low Fat or Low Carb filter to sort the current meal period using UNC’s published per-recipe nutrition. On iPhone, the free Eat UNC app also includes a built-in Meal Tracker that logs dining hall recipes and campus brand items straight from the menu and totals your daily calories, protein, fat and carbs on your device.',
+            links: [
+                { label: 'Macros, diet & allergens guide', href: '/guides/macros-and-diet' },
+                { label: 'Eat UNC iPhone app', href: '/unc-dining-app' },
+            ],
+        },
+        {
+            question: 'Can I filter UNC menus for vegan, halal, gluten-free, or peanut allergies?',
+            answer: 'Yes. Every dining hall menu on Eat UNC lets you filter by UNC’s published dietary tags — including Vegan, Vegetarian, Halal, and Made Without Gluten — and set exclusion warnings for major food allergens such as peanuts, tree nuts, milk, eggs, wheat, soy, fish, shellfish and sesame. Matching allergen items are dimmed rather than silently removed so nothing disappears without notice. For severe allergies, always verify ingredients with kitchen staff or counter signage.',
+            links: [
+                { label: 'Macros, diet & allergens guide', href: '/guides/macros-and-diet' },
+                { label: "Today's Chase menu", href: '/chase' },
+                { label: "Today's Top of Lenoir menu", href: '/lenoir' },
+            ],
+        },
+        {
+            question: 'Should I eat at Chase or Top of Lenoir?',
+            answer: 'Chase is the South Campus dining hall near first-year residence halls and Rams Head Rec, while Top of Lenoir sits on North Campus beside the Pit above the Bottom of Lenoir food court. Both take the same meal swipe and rotate different daily entrées and hours, so comparing today’s published menus and hours side by side is the quickest way to choose.',
+            links: [
+                { label: 'Chase vs. Top of Lenoir guide', href: '/guides/chase-vs-lenoir' },
+                { label: 'Both halls at a glance', href: '/today' },
+            ],
+        },
+        {
+            question: 'How is Eat UNC different from dining.unc.edu and the GET app?',
+            answer: 'Eat UNC is a free, student-built companion focused on fast daily decisions: searchable Chase and Top of Lenoir menus, live What’s Open Now hours across all campus venues, macro sorting, allergen dimming, campus brand nutrition, and an iPhone meal tracker with favorite-dish alerts. It has no UNC login — you still use dining.unc.edu for meal plan changes and the GET app or UNC One Card for mobile ordering and Flex/PLUS balances.',
+            links: [
+                { label: 'Eat UNC vs. official UNC dining tools', href: '/guides/eat-unc-vs-unc-dining' },
+                { label: 'Campus restaurant nutrition', href: '/brands' },
+            ],
+        },
+    ]
+
     return [
         {
             id: 'hours',
@@ -341,6 +377,14 @@ function buildGroups(date: string, locations: Location[], hours: LocationHours[]
             icon: <Clock className="w-5 h-5" />,
             iconClass: 'bg-amber-500/10 text-amber-600 dark:text-amber-400',
             entries: hoursEntries,
+        },
+        {
+            id: 'nutrition',
+            heading: 'Macros, allergens, Chase vs. Lenoir and the app',
+            intro: 'How to filter for protein, calories, dietary tags or allergens, compare the two halls, and pick the right UNC dining tool.',
+            icon: <Utensils className="w-5 h-5" />,
+            iconClass: 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400',
+            entries: nutritionEntries,
         },
         {
             id: 'cds',

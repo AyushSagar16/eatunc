@@ -161,6 +161,30 @@ function FooterContent() {
                             </li>
                             <li>
                                 <Link
+                                    href="/guides/macros-and-diet"
+                                    className={cn("transition-colors", isLanding ? "text-blue-100/60 hover:text-white" : "text-muted-foreground hover:text-foreground")}
+                                >
+                                    Macros &amp; Allergens Guide
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
+                                    href="/guides/chase-vs-lenoir"
+                                    className={cn("transition-colors", isLanding ? "text-blue-100/60 hover:text-white" : "text-muted-foreground hover:text-foreground")}
+                                >
+                                    Chase vs. Top of Lenoir
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
+                                    href="/guides/eat-unc-vs-unc-dining"
+                                    className={cn("transition-colors", isLanding ? "text-blue-100/60 hover:text-white" : "text-muted-foreground hover:text-foreground")}
+                                >
+                                    Eat UNC vs. UNC Tools
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
                                     href="/unc-dining-app"
                                     className={cn("transition-colors", isLanding ? "text-blue-100/60 hover:text-white" : "text-muted-foreground hover:text-foreground")}
                                 >
